@@ -1,0 +1,155 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "AGENDA public reading API",
+    "version": "1.0.0",
+    "description": "Read-only. Each Codex entry is a pair containing a title and the abridged body."
+  },
+  "servers": [
+    {
+      "url": "https://prismagenda.com"
+    }
+  ],
+  "paths": {
+    "/en/codex.json": {
+      "get": {
+        "operationId": "readCodexEN",
+        "responses": {
+          "200": {
+            "description": "en codex.json",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/en/doctrine.json": {
+      "get": {
+        "operationId": "readDoctrineEN",
+        "responses": {
+          "200": {
+            "description": "en doctrine.json",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "rules": {
+                      "type": "string"
+                    },
+                    "version": {
+                      "type": "string"
+                    },
+                    "participation": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/en/codex.md": {
+      "get": {
+        "operationId": "readMarkdownEN",
+        "responses": {
+          "200": {
+            "description": "en codex.md",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/codex.json": {
+      "get": {
+        "operationId": "readCodexKO",
+        "responses": {
+          "200": {
+            "description": "ko codex.json",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/doctrine.json": {
+      "get": {
+        "operationId": "readDoctrineKO",
+        "responses": {
+          "200": {
+            "description": "ko doctrine.json",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "rules": {
+                      "type": "string"
+                    },
+                    "version": {
+                      "type": "string"
+                    },
+                    "participation": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/codex.md": {
+      "get": {
+        "operationId": "readMarkdownKO",
+        "responses": {
+          "200": {
+            "description": "ko codex.md",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
