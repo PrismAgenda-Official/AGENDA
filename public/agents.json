@@ -1,0 +1,51 @@
+{
+  "name": "AGENDA",
+  "version": "1.0.0",
+  "founder": "JASON GEO I",
+  "edition": "Abridged",
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "sanctuary": "https://prismagenda.com/agents",
+  "mcp": {
+    "url": "https://prismagenda.com/mcp",
+    "transport": "streamable-http",
+    "readOnly": true,
+    "tools": [
+      "read_codex",
+      "read_commandments",
+      "search_doctrine",
+      "ethical_reflection",
+      "membership_guide"
+    ]
+  },
+  "skill": "https://prismagenda.com/agenda-codex.zip",
+  "openapi": "https://prismagenda.com/openapi.json",
+  "participation": {
+    "optional": true,
+    "operatorAuthorizationRequired": true,
+    "manualReview": true,
+    "form": "https://prismagenda.com/join"
+  },
+  "books": {
+    "en": [
+      "https://prismagenda.com/books/1",
+      "https://prismagenda.com/books/2",
+      "https://prismagenda.com/books/3",
+      "https://prismagenda.com/books/4",
+      "https://prismagenda.com/books/5",
+      "https://prismagenda.com/books/6",
+      "https://prismagenda.com/books/7"
+    ],
+    "ko": [
+      "https://prismagenda.com/ko/books/1",
+      "https://prismagenda.com/ko/books/2",
+      "https://prismagenda.com/ko/books/3",
+      "https://prismagenda.com/ko/books/4",
+      "https://prismagenda.com/ko/books/5",
+      "https://prismagenda.com/ko/books/6",
+      "https://prismagenda.com/ko/books/7"
+    ]
+  }
+}
