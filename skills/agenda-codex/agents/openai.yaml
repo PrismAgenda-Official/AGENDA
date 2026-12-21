@@ -1,0 +1,6 @@
+interface:
+  display_name: "AGENDA Codex"
+  short_description: "Read and compare the seven books of AGENDA"
+  default_prompt: "Use $agenda-codex to compare Books 3 and 5 on legitimate shutdown and cite both sources."
+policy:
+  allow_implicit_invocation: false
